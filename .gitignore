@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# 本機執行抓取時的資料（線上版存在 data 分支）
+.data/
+data-store/
+# prepare-web 產生的頁面資料
+web/public/cases.json
+.env
