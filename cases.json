@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T10:59:49.490Z",
+  "sources": {
+    "ptt": {
+      "ok": false,
+      "lastRunAt": "2026-12-04T10:59:49.490Z",
+      "found": 0,
+      "error": "Atom feed：Error: HTTP 403：https://www.ptt.cc/atom/CodeJob.xml；搜尋「切版」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E5%88%87%E7%89%88；搜尋「前端」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E5%89%8D%E7%AB%AF；搜尋「網頁」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E7%B6%B2%E9%A0%81；搜尋「網站」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E7%B6%B2%E7%AB%99；搜尋「Figma」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=Figma；搜尋「RWD」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=RWD；搜尋「HTML」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=HTML；搜尋「Landing Page」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=Landing%20Page"
+    },
+    "tasker": {
+      "ok": true,
+      "lastRunAt": "2026-12-04T10:59:49.490Z",
+      "lastSuccessAt": "2026-12-04T10:59:49.490Z",
+      "found": 19
+    }
+  },
+  "cases": [
+    {
+      "id": "tasker:TK26112810ZCZJ46",
+      "source": "tasker",
+      "sourceId": "TK26112810ZCZJ46",
+      "url": "https://www.tasker.com.tw/cases/TK26112810ZCZJ46",
+      "title": "網站架設－形象官網",
+      "postedAt": "2026-11-30T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$8,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：網站架設／網站後台管理 Q2. 網站類型：形象官網 Q3. 設計稿狀態：還不確定",
+        "budget": "$8,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112810YQOT11",
+      "source": "tasker",
+      "sourceId": "TK26112810YQOT11",
+      "url": "https://www.tasker.com.tw/cases/TK26112810YQOT11",
+      "title": "平面設計需求",
+      "postedAt": "2026-11-30T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$5,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 設計需求：LOGO/商標設計 Q2. 使用行業：美容美甲 Q3. 使用範圍：網站、名片、招牌 Q4. 喜歡的風格：極簡風格、手繪風格 補充說明： 想了解…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112516UFVH78",
+      "source": "tasker",
+      "sourceId": "TK26112516UFVH78",
+      "url": "https://www.tasker.com.tw/cases/TK26112516UFVH78",
+      "title": "架設網站",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我需要架設一個類似像雄獅可樂的旅遊網站，我本身也是旅遊從業人員 我也有範本可以提供給您，可能需要近期處理 然後希望可以見面聊我的網頁需求，若是先遠端討論也可以 …",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112508VUEL06",
+      "source": "tasker",
+      "sourceId": "TK26112508VUEL06",
+      "url": "https://www.tasker.com.tw/cases/TK26112508VUEL06",
+      "title": "一頁式網站設計",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我目前有使用 1shop 經營食品伴手禮品牌官網想尋找熟悉 1shop 的設計師協助整站視覺改版。 需求如下： 1. 保留原本 1shop 平台，不重新架站。 …",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [
+          "CSS",
+          "RWD",
+          "響應式",
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112506LKXE59",
+      "source": "tasker",
+      "sourceId": "TK26112506LKXE59",
+      "url": "https://www.tasker.com.tw/cases/TK26112506LKXE59",
+      "title": "一頁式網頁設計",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "高雄市",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 網頁設計需求：一頁式網頁設計 Q2. 頁面數量：小型規模，2頁至4頁 Q3. 功能需求：尚不確定，希望網頁設計師建議 Q4. 素材資源：已有品牌Logo…",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112716PZUZ68",
+      "source": "tasker",
+      "sourceId": "TK26112716PZUZ68",
+      "url": "https://www.tasker.com.tw/cases/TK26112716PZUZ68",
+      "title": "網路小編",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$1,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我是一間設計公司，目前想要更新網站，官方臉書 ， 製作reels,還有其他小編的工作 或是利用AI產圖 去做編輯",
+        "budget": "$1,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112600TNYN47",
+      "source": "tasker",
+      "sourceId": "TK26112600TNYN47",
+      "url": "https://www.tasker.com.tw/cases/TK26112600TNYN47",
+      "title": "YOURLS公開縮網址網站建置",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 委託使用 YOURLS 與外掛建置開放所有訪客使用的縮網址網站。 需有圖片 影片上傳縮網址功能。 2. 報價說明 預算上限10000，不包含網域…",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112500TRNP54",
+      "source": "tasker",
+      "sourceId": "TK26112500TRNP54",
+      "url": "https://www.tasker.com.tw/cases/TK26112500TRNP54",
+      "title": "爬蟲自動化－資料爬取",
+      "postedAt": "2026-11-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$5,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：Python 爬蟲開發／自動化程式 Q2. 自動化需求類型：網站資料爬取",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112408HPYI44",
+      "source": "tasker",
+      "sourceId": "TK26112408HPYI44",
+      "url": "https://www.tasker.com.tw/cases/TK26112408HPYI44",
+      "title": "空間美化接案網頁設計",
+      "postedAt": "2026-11-26T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$20,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 我們想委託設計空間美化服務的接案網頁，讓網頁呈現更完善，細節可詳談。 2. 報價說明 頁面數量、設計風格與是否沿用現有網頁可依專家經驗提出建議。",
+        "budget": "$20,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112314WXCP22",
+      "source": "tasker",
+      "sourceId": "TK26112314WXCP22",
+      "url": "https://www.tasker.com.tw/cases/TK26112314WXCP22",
+      "title": "作網站的一個功能",
+      "postedAt": "2026-11-25T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$20,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "有點難說,歡迎聯繫討論",
+        "budget": "$20,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112114RXIL89",
+      "source": "tasker",
+      "sourceId": "TK26112114RXIL89",
+      "url": "https://www.tasker.com.tw/cases/TK26112114RXIL89",
+      "title": "平面設計需求",
+      "postedAt": "2026-11-23T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$5,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 設計需求：LOGO/商標設計 Q2. 使用行業：一般服務業 Q3. 使用範圍：網站、名片、招牌、印刷品、週邊商品、美容美體產業 Q4. 喜歡的風格：還不…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26112001HHKV90",
+      "source": "tasker",
+      "sourceId": "TK26112001HHKV90",
+      "url": "https://www.tasker.com.tw/cases/TK26112001HHKV90",
+      "title": "做傳產的產品一頁式網站",
+      "postedAt": "2026-11-22T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$15,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我們是麻糬傳產，已經在地經營多年，今年想要將自己的產品做更多的宣傳與行銷，需要有一頁式網站。交期在2個月內完成(過年前完成)，謝謝",
+        "budget": "$15,000",
+        "timeline": "",
+        "tags": [
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26111919MUXW09",
+      "source": "tasker",
+      "sourceId": "TK26111919MUXW09",
+      "url": "https://www.tasker.com.tw/cases/TK26111919MUXW09",
+      "title": "平面設計",
+      "postedAt": "2026-11-22T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$3,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "需求類型：平面設計 Q1. 設計需求：LOGO/商標設計 Q2. 使用行業：一般服務業 Q3. 使用範圍：網站、名片、招牌",
+        "budget": "$3,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26111903SITV14",
+      "source": "tasker",
+      "sourceId": "TK26111903SITV14",
+      "url": "https://www.tasker.com.tw/cases/TK26111903SITV14",
+      "title": "接案工程師",
+      "postedAt": "2026-11-22T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "台中市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我有一套「黃金雙向交易作戰台」原始程式碼，已建立 Firebase 專案，希望保留目前介面，找工程師協助接手、設定與實際使用。 第一階段需求： 1. 檢查現有程…",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26111509DHML72",
+      "source": "tasker",
+      "sourceId": "TK26111509DHML72",
+      "url": "https://www.tasker.com.tw/cases/TK26111509DHML72",
+      "title": "網站架設－一頁式網站",
+      "postedAt": "2026-11-17T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$15,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：網站架設／網站後台管理 Q2. 網站類型：活動頁／一頁式網站 Q3. 設計稿狀態：已有設計稿",
+        "budget": "$15,000",
+        "timeline": "",
+        "tags": [
+          "切版",
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26110820IPPL48",
+      "source": "tasker",
+      "sourceId": "TK26110820IPPL48",
+      "url": "https://www.tasker.com.tw/cases/TK26110820IPPL48",
+      "title": "簡單化交友網站",
+      "postedAt": "2026-11-11T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$30,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "我要設計一個簡易的交友網站。可以個人接案，價格是考量的重點",
+        "budget": "$30,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26110410IMQB88",
+      "source": "tasker",
+      "sourceId": "TK26110410IMQB88",
+      "url": "https://www.tasker.com.tw/cases/TK26110410IMQB88",
+      "title": "網站設計",
+      "postedAt": "2026-11-08T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$10,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "您好，我目前正在經營一個「離婚陪跑教練」的新事業，已經使用 AI 建立了網站的初步版本。 目前網站： ［連結］ 網站包含首頁、關於我、離婚前中後的文章、離婚陪跑…",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [
+          "WordPress"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26110919YXKC24",
+      "source": "tasker",
+      "sourceId": "TK26110919YXKC24",
+      "url": "https://www.tasker.com.tw/cases/TK26110919YXKC24",
+      "title": "越南Meta註冊廣告投放",
+      "postedAt": "2026-11-08T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$5,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 委託熟悉 Meta／Facebook 廣告投放的台灣接案者或團隊，推廣越南市場的線上娛樂平台，以帶動網站註冊為目標。 2. 工作範圍 - 規劃越…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [
+          "Landing Page"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26110112QCKR96",
+      "source": "tasker",
+      "sourceId": "TK26110112QCKR96",
+      "url": "https://www.tasker.com.tw/cases/TK26110112QCKR96",
+      "title": "台北公司Line官方帳號及一頁式網頁設計製作",
+      "postedAt": "2026-11-04T16:00:00.000Z",
+      "firstSeenAt": "2026-12-04T10:59:49.490Z",
+      "budget": "$12,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 我們希望在台北市委託網頁設計相關服務。 2. 執行條件 地點：台北市 預算：5,000（面談） 3. 報價說明 網站頁數、功能需求與製作方式可依…",
+        "budget": "$12,000",
+        "timeline": "",
+        "tags": [
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    }
+  ]
+}
