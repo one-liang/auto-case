@@ -1,0 +1,103 @@
+name: 每日抓案
+
+on:
+  schedule:
+    # 台灣時間每天 20:00（UTC 12:00）；GitHub 的排程可能延遲幾分鐘到幾十分鐘
+    - cron: '0 12 * * *'
+  # 在 Actions 頁面手動執行
+  workflow_dispatch:
+  # 程式更新時只重新部署頁面，不重新抓取
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-cases
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      failed: ${{ steps.scrape.outputs.failed }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: 測試與型別檢查
+        run: |
+          npm test
+          npm run typecheck
+
+      - name: 取出 data 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data > /dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add --detach data-store FETCH_HEAD
+          else
+            echo "還沒有 data 分支，建立一條新的"
+            git worktree add --orphan -b data data-store
+          fi
+
+      - name: 抓案子並分級
+        id: scrape
+        if: github.event_name != 'push'
+        env:
+          DATA_DIR: data-store
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npm run scrape
+
+      - name: 存回 data 分支
+        if: github.event_name != 'push'
+        working-directory: data-store
+        run: |
+          git add cases.json
+          if git diff --cached --quiet; then
+            echo "資料沒有變動"
+          else
+            git commit -m "chore: 更新案件資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+            git push origin HEAD:refs/heads/data
+          fi
+
+      - name: Build 頁面
+        env:
+          DATA_DIR: data-store
+        run: npm run build
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  # 頁面照常部署，但只要有來源失敗或 Claude 金鑰有問題，就讓這次執行標成失敗，GitHub 會寄信通知
+  report:
+    needs: [build, deploy]
+    if: needs.build.outputs.failed == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::有來源抓取失敗或 Claude 無法使用，請看 build 工作「抓案子並分級」步驟的紀錄"
+          exit 1
