@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <title>切版案件雷達</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2410c'/%3E%3Cpath d='M9 11h14M9 16h9M9 21h11' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <p class="eyebrow">每天 20:00 自動整理前端切版外包案</p>
+        <h1>切版案件雷達</h1>
+        <p class="updated" id="updated">載入中…</p>
+        <ul class="sources" id="sources" aria-label="來源狀態"></ul>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="toolbar" aria-label="篩選">
+        <div class="filter">
+          <span class="filter-label" id="tier-label">分級</span>
+          <div class="chips" id="tier-filter" role="group" aria-labelledby="tier-label"></div>
+        </div>
+        <div class="filter">
+          <span class="filter-label" id="source-label">來源</span>
+          <div class="chips" id="source-filter" role="group" aria-labelledby="source-label"></div>
+        </div>
+        <div class="filter">
+          <label class="filter-label" for="status-filter">狀態</label>
+          <select id="status-filter">
+            <option value="active">全部（不含略過）</option>
+            <option value="interested">有興趣</option>
+            <option value="applied">已應徵</option>
+            <option value="skipped">已略過</option>
+          </select>
+        </div>
+        <div class="filter">
+          <span class="filter-label" id="range-label">範圍</span>
+          <div class="segmented" id="range-filter" role="group" aria-labelledby="range-label">
+            <button type="button" data-range="14">近 14 天</button>
+            <button type="button" data-range="60">全部（60 天）</button>
+          </div>
+        </div>
+      </section>
+
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <ol class="cases" id="cases"></ol>
+      <div class="empty" id="empty" hidden>
+        <p class="empty-title">目前沒有符合條件的案子</p>
+        <p>試試看把範圍改成「全部（60 天）」，或打開「★」和「已排除」看看。</p>
+      </div>
+    </main>
+
+    <footer class="wrap footer">
+      <p>
+        資料來源：PTT CodeJob、Tasker 出任務。分級由 Claude 判斷，僅供參考；標記只存在這個瀏覽器。
+        <a href="https://github.com/one-liang/auto-case" target="_blank" rel="noopener noreferrer">原始碼</a>
+      </p>
+    </footer>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "search": ["切版", "前端", "網頁", "網站", "Figma", "RWD", "HTML", "Landing Page"],
+  "exclude": [],
+  "fallback": {
+    "figma": ["Figma"],
+    "slicing": ["切版", "HTML", "CSS", "RWD", "響應式", "Landing Page", "一頁式", "前端", "Vue", "React", "Nuxt", "Next.js"],
+    "general": ["網頁", "網站", "官網", "形象網站"],
+    "capAtOneStar": ["WordPress", "Shopify", "SHOPLINE", "Wix", "套版", "需設計", "協助設計", "包含設計", "設計+切版", "設計及切版", "設計與切版", "設計加切版"]
+  }
+}
