@@ -1,0 +1,35 @@
+{
+  "name": "auto-case",
+  "version": "0.1.0",
+  "private": true,
+  "description": "每天搜尋前端切版外包案，整理成 GitHub Pages 清單",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "scrape": "node --max-http-header-size=131072 src/run.ts",
+    "prepare-web": "node scripts/prepare-web.ts",
+    "dev": "npm run prepare-web && vite",
+    "build": "npm run prepare-web && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/one-liang/auto-case.git"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "cheerio": "^1.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
