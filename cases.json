@@ -1,21 +1,83 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T10:59:49.490Z",
+  "updatedAt": "2026-12-06T03:15:02.117Z",
   "sources": {
-    "ptt": {
-      "ok": false,
-      "lastRunAt": "2026-12-04T10:59:49.490Z",
-      "found": 0,
-      "error": "Atom feed：Error: HTTP 403：https://www.ptt.cc/atom/CodeJob.xml；搜尋「切版」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E5%88%87%E7%89%88；搜尋「前端」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E5%89%8D%E7%AB%AF；搜尋「網頁」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E7%B6%B2%E9%A0%81；搜尋「網站」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=%E7%B6%B2%E7%AB%99；搜尋「Figma」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=Figma；搜尋「RWD」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=RWD；搜尋「HTML」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=HTML；搜尋「Landing Page」：Error: HTTP 403：https://www.ptt.cc/bbs/CodeJob/search?q=Landing%20Page"
-    },
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-04T10:59:49.490Z",
-      "lastSuccessAt": "2026-12-04T10:59:49.490Z",
-      "found": 19
+      "lastRunAt": "2026-12-06T03:15:02.117Z",
+      "lastSuccessAt": "2026-12-06T03:15:02.117Z",
+      "found": 21
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26113023FYDM43",
+      "source": "tasker",
+      "sourceId": "TK26113023FYDM43",
+      "url": "https://www.tasker.com.tw/cases/TK26113023FYDM43",
+      "title": "網站架設－形象官網",
+      "postedAt": "2026-12-02T16:00:00.000Z",
+      "firstSeenAt": "2026-12-06T03:15:02.117Z",
+      "budget": "$20,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：網站架設／網站後台管理 Q2. 網站類型：形象官網 Q3. 設計稿狀態：還不確定",
+        "budget": "$20,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26111922WUGJ19",
+      "source": "tasker",
+      "sourceId": "TK26111922WUGJ19",
+      "url": "https://www.tasker.com.tw/cases/TK26111922WUGJ19",
+      "title": "【網站架設】尋找接案工程師｜手作工作室品牌客製官網（預算 20,000 元）",
+      "postedAt": "2026-12-02T16:00:00.000Z",
+      "firstSeenAt": "2026-12-06T03:15:02.117Z",
+      "budget": "$20,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "網站製作需求｜hola handmade 品牌官方網站 預算：NT$20,000 元左右，請提供完整報價 希望尋找有網站設計及電商開發經驗的工程師，協助製作品牌…",
+        "budget": "$20,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26113016NZIC14",
+      "source": "tasker",
+      "sourceId": "TK26113016NZIC14",
+      "url": "https://www.tasker.com.tw/cases/TK26113016NZIC14",
+      "title": "Amazon 電商視覺設計＋品牌行銷企劃｜運動用品品牌",
+      "postedAt": "2026-12-02T16:00:00.000Z",
+      "firstSeenAt": "2026-12-06T03:15:02.117Z",
+      "budget": "$25,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "psd",
+        "summary": "【長期合作】Amazon 電商視覺設計＋品牌行銷企劃｜運動用品品牌 DRYMILE 專案介紹 我們是 DRYMILE 國際運動用品品牌，主要產品包括防水手套、防…",
+        "budget": "$25,000",
+        "timeline": "",
+        "tags": [
+          "Shopify"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26112810ZCZJ46",
       "source": "tasker",
