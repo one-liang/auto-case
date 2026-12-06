@@ -1,6 +1,6 @@
 {
   "name": "auto-case",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "每天搜尋前端切版外包案，整理成 GitHub Pages 清單",
   "type": "module",
