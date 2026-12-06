@@ -1,4 +1,4 @@
-import type { RawCase, SourceId } from '../types.ts';
+import { SOURCE_LABELS, type RawCase, type SourceId } from '../types.ts';
 import { collectPtt } from './ptt.ts';
 import { collectTasker } from './tasker.ts';
 
@@ -20,3 +20,10 @@ export const SOURCES: Record<SourceId, (ctx: CollectContext) => Promise<CollectR
   ptt: collectPtt,
   tasker: collectTasker,
 };
+
+/** config/sources.json：來源 → 是否啟用。沒寫到的來源預設啟用。 */
+export type SourceConfig = Partial<Record<SourceId, boolean>>;
+
+export function enabledSources(config: SourceConfig): SourceId[] {
+  return (Object.keys(SOURCE_LABELS) as SourceId[]).filter((id) => config[id] !== false);
+}

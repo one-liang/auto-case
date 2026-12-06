@@ -1,7 +1,7 @@
 import { appendFile, readFile } from 'node:fs/promises';
 import { ClaudeUnavailableError, createClaudeClassifier } from './classify/claude.ts';
 import { keywordClassify, passesPrefilter, prefilterRejected } from './classify/keywords.ts';
-import { SOURCES } from './sources/index.ts';
+import { SOURCES, enabledSources, type SourceConfig } from './sources/index.ts';
 import { LOOKBACK_DAYS, caseId, daysAgo, isFinal, loadData, mergeCases, saveData, toStored } from './store.ts';
 import {
   SOURCE_LABELS,
@@ -17,23 +17,28 @@ const DATA_DIR = process.env.DATA_DIR ?? '.data';
 /** 每次最多送幾則給 Claude，避免費用失控 */
 const AI_LIMIT = 100;
 
+async function readConfig<T>(name: string): Promise<T> {
+  return JSON.parse(await readFile(new URL(`../config/${name}`, import.meta.url), 'utf8')) as T;
+}
+
 async function main() {
   const now = new Date();
   const nowIso = now.toISOString();
-  const config = JSON.parse(
-    await readFile(new URL('../config/keywords.json', import.meta.url), 'utf8'),
-  ) as KeywordConfig;
+  const config = await readConfig<KeywordConfig>('keywords.json');
+  const enabled = enabledSources(await readConfig<SourceConfig>('sources.json'));
   const data = await loadData(DATA_DIR);
   const existing = new Map(data.cases.map((item) => [item.id, item]));
 
-  // 1. 抓各來源
+  // 1. 抓各來源（停用的來源不抓，也不留狀態，頁面就不會一直顯示它失敗）
   const raws: RawCase[] = [];
-  const sources: DataFile['sources'] = { ...data.sources };
-  for (const [id, collect] of Object.entries(SOURCES) as [SourceId, (typeof SOURCES)[SourceId]][]) {
+  const sources: DataFile['sources'] = {};
+  const disabled = (Object.keys(SOURCES) as SourceId[]).filter((id) => !enabled.includes(id));
+  if (disabled.length > 0) console.log(`略過已停用的來源：${disabled.map((id) => SOURCE_LABELS[id]).join('、')}`);
+  for (const id of enabled) {
     const previous = data.sources[id];
     console.log(`▶ 抓取 ${SOURCE_LABELS[id]}…`);
     try {
-      const { cases, errors } = await collect({
+      const { cases, errors } = await SOURCES[id]({
         keywords: config.search,
         since: daysAgo(now, LOOKBACK_DAYS),
         needsBody: (caseKey) => {

@@ -6,10 +6,12 @@
 
 ## 來源
 
-| 來源 | 抓法 |
-|---|---|
-| PTT CodeJob | Atom feed 加關鍵字搜尋，只收 `[發案]`，標題寫已徵到、已結案的不收 |
-| Tasker 出任務 | `/cases?keyword=` 搜尋頁，列表卡片就有完整說明 |
+| 來源 | 狀態 | 抓法 |
+|---|---|---|
+| Tasker 出任務 | 啟用 | `/cases?keyword=` 搜尋頁，列表卡片就有完整說明 |
+| PTT CodeJob | 停用 | Atom feed 加關鍵字搜尋，只收 `[發案]`，標題寫已徵到、已結案的不收 |
+
+PTT 會擋 GitHub Actions 的 IP（每個請求都回 HTTP 403），所以先停用；程式保留，之後要打開見下方「開關來源」。
 
 臉書社團、104、518、1111、Upwork 等平台需要登入或擋自動化工具，沒有收。
 
@@ -35,6 +37,10 @@
 ```powershell
 gh secret set ANTHROPIC_API_KEY
 ```
+
+### 開關來源
+
+編輯 [`config/sources.json`](config/sources.json)，`true` 是啟用、`false` 是停用，沒寫到的來源預設啟用。停用的來源不會抓取，頁面上也不會顯示它的狀態；之前抓到的案件會留到 60 天後自然清掉。
 
 ### 改關鍵字
 

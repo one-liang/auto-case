@@ -110,24 +110,33 @@ function renderHeader(current: DataFile) {
     ? `最後更新：${dateTimeFormat.format(new Date(current.updatedAt))}`
     : '還沒有資料，第一次排程執行後就會出現';
 
+  // 只列這次有跑的來源；停用的來源不會有狀態
   $('sources').replaceChildren(
-    ...SOURCE_IDS.map((id) => {
+    ...SOURCE_IDS.flatMap((id) => {
       const status = current.sources[id];
-      const text = !status
-        ? `${SOURCE_LABELS[id]} · 尚未執行`
-        : status.ok
-          ? `${SOURCE_LABELS[id]} · 找到 ${status.found} 則`
-          : `${SOURCE_LABELS[id]} · 抓取失敗${
-              status.lastSuccessAt ? `（最後成功 ${dateTimeFormat.format(new Date(status.lastSuccessAt))}）` : ''
-            }`;
-      const li = h('li', { className: `source ${status ? (status.ok ? 'is-ok' : 'is-error') : ''}`, textContent: text });
-      if (status?.error) li.title = status.error;
-      return li;
+      if (!status) return [];
+      const text = status.ok
+        ? `${SOURCE_LABELS[id]} · 找到 ${status.found} 則`
+        : `${SOURCE_LABELS[id]} · 抓取失敗${
+            status.lastSuccessAt ? `（最後成功 ${dateTimeFormat.format(new Date(status.lastSuccessAt))}）` : ''
+          }`;
+      const li = h('li', { className: `source ${status.ok ? 'is-ok' : 'is-error'}`, textContent: text });
+      if (status.error) li.title = status.error;
+      return [li];
     }),
   );
 }
 
-function renderFilters(tierCounts: Map<Tier, number>, sourceCounts: Map<SourceId, number>) {
+/** 篩選列的來源：這次有跑的，加上停用前留下案件的 */
+function filterSources(current: DataFile): SourceId[] {
+  return SOURCE_IDS.filter((id) => current.sources[id] || current.cases.some((item) => item.source === id));
+}
+
+function renderFilters(
+  sourceIds: SourceId[],
+  tierCounts: Map<Tier, number>,
+  sourceCounts: Map<SourceId, number>,
+) {
   $('tier-filter').replaceChildren(
     ...TIER_CHIPS.map(({ tier, label }) => {
       const button = h(
@@ -143,7 +152,7 @@ function renderFilters(tierCounts: Map<Tier, number>, sourceCounts: Map<SourceId
   );
 
   $('source-filter').replaceChildren(
-    ...SOURCE_IDS.map((id) => {
+    ...sourceIds.map((id) => {
       const button = h(
         'button',
         { type: 'button', className: 'chip' },
@@ -253,7 +262,7 @@ function render() {
     .sort((a, b) => b.classification.tier - a.classification.tier || b.postedAt.localeCompare(a.postedAt));
 
   renderHeader(current);
-  renderFilters(tierCounts, sourceCounts);
+  renderFilters(filterSources(current), tierCounts, sourceCounts);
 
   const newCount = list.filter((item) => item.firstSeenAt === current.updatedAt).length;
   $('count').textContent = list.length > 0 ? `共 ${list.length} 則${newCount > 0 ? `，其中 ${newCount} 則是今天新出現的` : ''}` : '';
