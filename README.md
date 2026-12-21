@@ -1,6 +1,6 @@
 # 切版案件雷達
 
-每天台灣時間 20:00 自動搜尋前端切版外包案，用 Claude 分級後整理成一頁清單：
+每天台灣時間 20:17 自動搜尋前端切版外包案，用 Claude 分級後整理成一頁清單：
 
 **https://one-liang.github.io/auto-case/**
 
@@ -52,7 +52,7 @@ gh secret set ANTHROPIC_API_KEY
 
 ## 運作方式
 
-- [`.github/workflows/daily.yml`](.github/workflows/daily.yml) 每天 UTC 12:00 執行：抓取 → 分級 → 把 `cases.json` commit 到 `data` 分支 → build 頁面 → 部署到 GitHub Pages。
+- [`.github/workflows/daily.yml`](.github/workflows/daily.yml) 每天 UTC 12:17 執行：抓取 → 分級 → 把 `cases.json` commit 到 `data` 分支 → build 頁面 → 部署到 GitHub Pages。
 - 也可以在 Actions 頁面手動執行「每日抓案」。推送到 `main` 時只重新部署頁面，不會重新抓取。
 - 有來源抓取失敗或 Claude 金鑰有問題時，頁面照常更新，但這次執行會標成失敗，GitHub 會寄信通知。
 - 資料保留 60 天；每次執行會往回找 30 天內的案件。
