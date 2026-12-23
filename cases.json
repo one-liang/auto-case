@@ -1,15 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:27:03.087Z",
+  "updatedAt": "2026-12-23T19:05:51.204Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-22T19:27:03.087Z",
-      "lastSuccessAt": "2026-12-22T19:27:03.087Z",
-      "found": 18
+      "lastRunAt": "2026-12-23T19:05:51.204Z",
+      "lastSuccessAt": "2026-12-23T19:05:51.204Z",
+      "found": 19
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26121704TYTM25",
+      "source": "tasker",
+      "sourceId": "TK26121704TYTM25",
+      "url": "https://www.tasker.com.tw/cases/TK26121704TYTM25",
+      "title": "修改公司Logo、網頁改版與自媒體行銷",
+      "postedAt": "2026-12-20T16:00:00.000Z",
+      "firstSeenAt": "2026-12-23T19:05:51.204Z",
+      "budget": "$30,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 我們想委託修改現有公司 Logo、重新設計網頁橫幅，並尋找能長期配合的自媒體行銷人才。 2. 工作範圍 - 修改現有公司 Logo。 - 重新設…",
+        "budget": "$30,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26121616LMJZ49",
+      "source": "tasker",
+      "sourceId": "TK26121616LMJZ49",
+      "url": "https://www.tasker.com.tw/cases/TK26121616LMJZ49",
+      "title": "資安風險評估",
+      "postedAt": "2026-12-20T16:00:00.000Z",
+      "firstSeenAt": "2026-12-23T19:05:51.204Z",
+      "budget": "$20,000",
+      "location": "台中市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 我們希望委託資安顧問進行風險評估。 2. 報價說明 評估對象、評估範圍與成果形式可依專家經驗提出建議 3.我司主要是資安跟買賣設備為主!那未來會…",
+        "budget": "$20,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26121420DPHJ55",
       "source": "tasker",
