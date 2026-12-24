@@ -1,15 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:05:51.204Z",
+  "updatedAt": "2026-12-24T18:53:56.753Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-23T19:05:51.204Z",
-      "lastSuccessAt": "2026-12-23T19:05:51.204Z",
+      "lastRunAt": "2026-12-24T18:53:56.753Z",
+      "lastSuccessAt": "2026-12-24T18:53:56.753Z",
       "found": 19
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26121915TAVD17",
+      "source": "tasker",
+      "sourceId": "TK26121915TAVD17",
+      "url": "https://www.tasker.com.tw/cases/TK26121915TAVD17",
+      "title": "網站系統資安審查與複審",
+      "postedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeenAt": "2026-12-24T18:53:56.753Z",
+      "budget": "$30,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "1. 案件摘要 委託資安專家在專案成案後審查網站系統，提供書面建議，並於改正後再次審查。 2. 規格與交付 審查次數：首次審查與改正後複審，共兩次。 交付內容：…",
+        "budget": "$30,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26121704TYTM25",
       "source": "tasker",
