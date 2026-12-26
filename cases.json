@@ -1,15 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:48:25.192Z",
+  "updatedAt": "2026-12-26T17:44:01.657Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-25T18:48:25.192Z",
-      "lastSuccessAt": "2026-12-25T18:48:25.192Z",
+      "lastRunAt": "2026-12-26T17:44:01.657Z",
+      "lastSuccessAt": "2026-12-26T17:44:01.657Z",
       "found": 19
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26121819SKIU09",
+      "source": "tasker",
+      "sourceId": "TK26121819SKIU09",
+      "url": "https://www.tasker.com.tw/cases/TK26121819SKIU09",
+      "title": "徵求電商營運實戰顧問｜長期合作",
+      "postedAt": "2026-12-23T16:00:00.000Z",
+      "firstSeenAt": "2026-12-26T17:44:01.657Z",
+      "budget": "$5,000",
+      "location": "台南市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "本案刊登金額為初步顧問諮詢預算，後續長期合作方式及顧問費用，將依專業能力、服務內容及合作頻率另行商議。 行銷企劃、電商代營運。 台南近50年品牌經營歷史的食品企…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26121915TAVD17",
       "source": "tasker",
