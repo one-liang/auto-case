@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:38:29.201Z",
+  "updatedAt": "2026-12-29T20:06:37.564Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-28T22:38:29.201Z",
-      "lastSuccessAt": "2026-12-28T22:38:29.201Z",
-      "found": 17
+      "lastRunAt": "2026-12-29T20:06:37.564Z",
+      "lastSuccessAt": "2026-12-29T20:06:37.564Z",
+      "found": 15
     }
   },
   "cases": [
