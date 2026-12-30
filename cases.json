@@ -1,15 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:06:37.564Z",
+  "updatedAt": "2026-12-30T19:41:31.359Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-29T20:06:37.564Z",
-      "lastSuccessAt": "2026-12-29T20:06:37.564Z",
-      "found": 15
+      "lastRunAt": "2026-12-30T19:41:31.359Z",
+      "lastSuccessAt": "2026-12-30T19:41:31.359Z",
+      "found": 16
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26122416NDYM17",
+      "source": "tasker",
+      "sourceId": "TK26122416NDYM17",
+      "url": "https://www.tasker.com.tw/cases/TK26122416NDYM17",
+      "title": "Banner",
+      "postedAt": "2026-12-27T16:00:00.000Z",
+      "firstSeenAt": "2026-12-30T19:41:31.359Z",
+      "budget": "$2,500",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "為小型律師事務所網站製作 banner，交付 Affinity 原始檔。",
+        "budget": "$2,500",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26122206GYWO25",
+      "source": "tasker",
+      "sourceId": "TK26122206GYWO25",
+      "url": "https://www.tasker.com.tw/cases/TK26122206GYWO25",
+      "title": "網站建置",
+      "postedAt": "2026-12-27T16:00:00.000Z",
+      "firstSeenAt": "2026-12-30T19:41:31.359Z",
+      "budget": "$10,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "建置小型網站，不需電商等功能，內容詳談。 請附作品 URL。",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26121819SKIU09",
       "source": "tasker",
