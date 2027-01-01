@@ -1,15 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:57:35.256Z",
+  "updatedAt": "2027-01-01T19:58:34.241Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2026-12-31T19:57:35.256Z",
-      "lastSuccessAt": "2026-12-31T19:57:35.256Z",
-      "found": 14
+      "lastRunAt": "2027-01-01T19:58:34.241Z",
+      "lastSuccessAt": "2027-01-01T19:58:34.241Z",
+      "found": 16
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26122714BRUC22",
+      "source": "tasker",
+      "sourceId": "TK26122714BRUC22",
+      "url": "https://www.tasker.com.tw/cases/TK26122714BRUC22",
+      "title": "希望協助開發及製作使用 DT1-028K 壓電薄膜的小型無線撞擊感測模組，包含電子零件選型、訊號調理電路設計、程式撰寫",
+      "postedAt": "2026-12-29T16:00:00.000Z",
+      "firstSeenAt": "2027-01-01T19:58:34.241Z",
+      "budget": "$5,000",
+      "location": "台中市",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "您好，我是朝陽科技大學工業設計系的大四學生，目前正在進行碳纖維結合壓電材料的畢業專題，希望透過壓電感測技術，擷取碳纖維受到撞擊時所產生的訊號，並以全罩式安全帽作…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [
+          "前端"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26122706MGWL87",
+      "source": "tasker",
+      "sourceId": "TK26122706MGWL87",
+      "url": "https://www.tasker.com.tw/cases/TK26122706MGWL87",
+      "title": "爬蟲自動化－資料爬取",
+      "postedAt": "2026-12-29T16:00:00.000Z",
+      "firstSeenAt": "2027-01-01T19:58:34.241Z",
+      "budget": "$1,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：Python 爬蟲開發／自動化程式 Q2. 自動化需求類型：網站資料爬取",
+        "budget": "$1,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26122416NDYM17",
       "source": "tasker",
