@@ -1,15 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:58:34.241Z",
+  "updatedAt": "2027-01-02T18:31:33.603Z",
   "sources": {
     "tasker": {
       "ok": true,
-      "lastRunAt": "2027-01-01T19:58:34.241Z",
-      "lastSuccessAt": "2027-01-01T19:58:34.241Z",
-      "found": 16
+      "lastRunAt": "2027-01-02T18:31:33.603Z",
+      "lastSuccessAt": "2027-01-02T18:31:33.603Z",
+      "found": 17
     }
   },
   "cases": [
+    {
+      "id": "tasker:TK26122813SWRG26",
+      "source": "tasker",
+      "sourceId": "TK26122813SWRG26",
+      "url": "https://www.tasker.com.tw/cases/TK26122813SWRG26",
+      "title": "網站架設－一頁式網站",
+      "postedAt": "2026-12-30T16:00:00.000Z",
+      "firstSeenAt": "2027-01-02T18:31:33.603Z",
+      "budget": "$10,000",
+      "location": "可遠端",
+      "closed": false,
+      "classification": {
+        "tier": 2,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 服務類型：網站架設／網站後台管理 Q2. 網站類型：活動頁／一頁式網站 Q3. 設計稿狀態：需含 UI 設計",
+        "budget": "$10,000",
+        "timeline": "",
+        "tags": [
+          "一頁式"
+        ],
+        "reason": "關鍵字分級"
+      }
+    },
+    {
+      "id": "tasker:TK26122808RPJR52",
+      "source": "tasker",
+      "sourceId": "TK26122808RPJR52",
+      "url": "https://www.tasker.com.tw/cases/TK26122808RPJR52",
+      "title": "平面設計需求",
+      "postedAt": "2026-12-30T16:00:00.000Z",
+      "firstSeenAt": "2027-01-02T18:31:33.603Z",
+      "budget": "$5,000",
+      "location": "台北市",
+      "closed": false,
+      "classification": {
+        "tier": 1,
+        "method": "keyword",
+        "designFormat": "unspecified",
+        "summary": "Q1. 設計需求：LOGO/商標設計 Q2. 使用行業：住宿餐飲服務業 Q3. 使用範圍：網站、印刷品、週邊商品、名片、招牌 Q4. 喜歡的風格：極簡風格 補充…",
+        "budget": "$5,000",
+        "timeline": "",
+        "tags": [],
+        "reason": "關鍵字分級"
+      }
+    },
     {
       "id": "tasker:TK26122714BRUC22",
       "source": "tasker",
